@@ -188,3 +188,13 @@ QEMU 读出来全是 `0x00000000`（条目、`CID0`、`PID0`）→ 模拟器。
 * ARM MPS2 and MPS2+ Technical Reference Manual, 100112（存储布局、UART、SCC）
 * QEMU 文档 `docs/system/arm/mps2.rst`（mps2-an385 机器、UART 分配、映射说明）
 * CMSDK APB UART 寄存器定义（DATA/STATE/CTRL/BAUDDIV）
+
+## AI 交流记录
+
+本次任务中与 AI 的真实对话节选（文字取自对话原文，按原文排版为图片）：
+
+![AI 对话 1](docs/ai-1.png)
+
+![AI 对话 2](docs/ai-2.png)
+
+![AI 对话 3](docs/ai-3.png)

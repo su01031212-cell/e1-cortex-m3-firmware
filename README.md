@@ -212,3 +212,14 @@ the debug/CPU-property resources used by the final three probes.
 * QEMU documentation: `docs/system/arm/mps2.rst` (mps2-an385 machine, UART
   assignment, remapping caveat).
 * CMSDK APB UART register map (DATA/STATE/CTRL/BAUDDIV).
+
+## AI chat records
+
+Excerpts from the actual AI session used for this task (the text is quoted from
+the session; the layout was rendered for this README):
+
+![AI chat 1](docs/ai-1.png)
+
+![AI chat 2](docs/ai-2.png)
+
+![AI chat 3](docs/ai-3.png)
