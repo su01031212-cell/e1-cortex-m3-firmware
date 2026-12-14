@@ -215,8 +215,7 @@ the debug/CPU-property resources used by the final three probes.
 
 ## AI chat records
 
-Excerpts from the actual AI session used for this task (the text is quoted from
-the session; the layout was rendered for this README):
+Screenshots from the actual AI session used for this task:
 
 ![AI chat 1](docs/ai-1.png)
 
