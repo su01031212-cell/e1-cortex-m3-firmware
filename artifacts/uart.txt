@@ -1,0 +1,43 @@
+
+==============================================
+ E1 - Cortex-M3 bare-metal firmware
+ target : MPS2 AN385 (qemu -M mps2-an385)
+ vectors: 16 exceptions + 32 IRQs, no SDK
+ output : UART0 0x40004000, no semihosting
+==============================================
+[boot]
+    current MSP        = 0x203FFFF8
+    SCB->VTOR          = 0x00000000
+    vector[0] (SP)     = 0x20400000
+    vector[1] (reset)  = 0x000000C1
+
+[probe 1] CPUID (SCB->CPUID @ 0xE000ED00)
+    raw CPUID           = 0x410FC231
+    implementer        = 0x00000041,  part = 0x00000C23  (ARM Cortex-M3)
+    revision           = r0p1
+    expected on HW AN385 = 0x412FC230
+    QEMU cortex-m3     = r0p1 (0x410FC231)
+    verdict            = EMULATOR
+
+[probe 2] DWT cycle counter (0xE0001000)
+    DWT->CTRL           = 0x00000000
+    CYCCNT before       = 0x00000000
+    CYCCNT after        = 0x00000000
+    delta               = 0x00000000
+    expected on HW     : counter advances (1 per core clock)
+    verdict            = EMULATOR
+
+[probe 3] CoreSight ROM table (0xE00FF000)
+    ROM entry 0         = 0x00000000
+    ROM entry 1         = 0x00000000
+    CID0 (0xE00FFFD0)   = 0x00000000
+    PID0 (0xE00FFFE0)   = 0x00000000
+    expected on HW     : non-zero entries, CID0 = 0x0D (ARM)
+    verdict            = EMULATOR
+
+==================== RESULT ====================
+    votes for EMULATOR : 3 / 3
+    votes for HARDWARE : 0 / 3
+    FINAL              : EMULATOR (QEMU) - not real silicon
+
+[halt] main loop, waiting forever
